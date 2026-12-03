@@ -1,15 +1,12 @@
 'use client';
 
-import {
-  createElement,
-  useEffect,
-  useMemo,
-  useState,
-  type ImgHTMLAttributes,
-} from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import StaticImage from '@/components/static-image';
 import { Check, Copy, Info, Leaf, LoaderCircle, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
+import CollabPicker from '@/app/collab-picker';
+import { collabGroups, collabTrait, withCollabMembers } from '@/app/lib/collab';
 import rawData from '@/app/data/tft-set19.json';
 import rawPlannerCodes from '@/app/data/tft-set19-planner.json';
 import {
@@ -21,6 +18,10 @@ import {
 
 const data = rawData as unknown as TftData;
 const plannerCodes = rawPlannerCodes as Record<string, number>;
+const collabPoolIds = new Set(collabGroups.flat());
+const collabPool = data.champions
+  .filter((champion) => collabPoolIds.has(champion.id))
+  .sort((a, b) => a.cost - b.cost || a.name.localeCompare(b.name, 'zh-CN'));
 const levels = [8, 9, 10, 11] as const;
 const defaultCounts: Record<string, number> = {};
 const professionEmblemIds = new Set(rawData.professionEmblemIds);
@@ -91,17 +92,6 @@ const createTeamPlannerCode = (board: BoardResult) => {
     .join('')}TFTSet19`;
 };
 
-function StaticImage({
-  unoptimized: _unoptimized,
-  alt,
-  ...props
-}: Omit<ImgHTMLAttributes<HTMLImageElement>, 'alt'> & {
-  alt: string;
-  unoptimized?: boolean;
-}) {
-  return createElement('img', { ...props, alt });
-}
-
 export default function Home() {
   const [emblemCounts, setEmblemCounts] =
     useState<Record<string, number>>(defaultCounts);
@@ -110,6 +100,17 @@ export default function Home() {
     Record<CraftTool, number>
   >({ spatula: 0, pan: 0 });
   const [includeUnlocks, setIncludeUnlocks] = useState(false);
+  const [collabEnabled, setCollabEnabled] = useState(false);
+  const [collabPicks, setCollabPicks] = useState<string[]>([]);
+  const collabMatches = useMemo(
+    () => collabGroups.filter((group) => collabPicks.every((id) => group.includes(id))),
+    [collabPicks],
+  );
+  const boardData = useMemo(() => {
+    if (!collabEnabled) return data;
+    const members = collabMatches.length === 1 ? collabMatches[0] : collabPicks;
+    return withCollabMembers(data, members);
+  }, [collabEnabled, collabMatches, collabPicks]);
   const [results, setResults] = useState<
     Partial<Record<number, BoardResult[]>>
   >({});
@@ -157,7 +158,7 @@ export default function Home() {
       try {
         for (const level of levels) {
           const boards = await optimizeBoards(
-            data,
+            boardData,
             level,
             emblemCounts,
             includeUnlocks,
@@ -180,7 +181,7 @@ export default function Home() {
       cancelled = true;
       window.clearTimeout(timer);
     };
-  }, [craftBudgets, emblemCounts, includeUnlocks]);
+  }, [boardData, craftBudgets, emblemCounts, includeUnlocks]);
 
   const cycleCraftTool = (tool: CraftTool) => {
     setCraftToolCounts((current) => ({
@@ -248,6 +249,14 @@ export default function Home() {
             className="panel h-full p-4 sm:p-5"
             aria-labelledby="emblem-heading"
           >
+            <CollabPicker
+              enabled={collabEnabled}
+              onToggle={setCollabEnabled}
+              picks={collabPicks}
+              onPick={setCollabPicks}
+              matches={collabMatches}
+              champions={collabPool}
+            />
             <div className="mb-4 flex items-center justify-between">
               <h2
                 id="emblem-heading"
@@ -623,6 +632,9 @@ export default function Home() {
                                     )}
                                   </div>
                                   <h3 title={champion.name}>{champion.name}</h3>
+                                  {collabEnabled && champion.traitWeights[collabTrait] > 0 && (
+                                    <span className="collab-board-label">合奏</span>
+                                  )}
                                   {champion.featured && (
                                     <p className="special-note">
                                       客串{champion.featured}
@@ -669,7 +681,7 @@ export default function Home() {
                     <Info className="mt-0.5 size-3.5 shrink-0" />
                     <p>
                       每个人口独立求最优解；“本级新增”仅用于对照上一人口主清单。按一星计算
-                      K/DA，合奏的随机成员和战斗中生成的纹章不计入。
+                      K/DA。战斗中生成的纹章不计入。
                     </p>
                   </div>
                 </>
