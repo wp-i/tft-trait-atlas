@@ -1,0 +1,2683 @@
+{
+  "meta": {
+    "set": 19,
+    "patch": "19.1",
+    "title": "Prismatic Tour",
+    "locale": "zh_CN",
+    "syncedAt": "2026-12-03 10:50:21",
+    "source": "腾讯英雄联盟 / tactics.tools"
+  },
+  "traits": [
+    {
+      "id": "akali-truedamage19-uniquetrait",
+      "apiName": "DA_Akali_TrueDamage19_UniqueTrait",
+      "name": "说唱女王",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/akali-truedamage19-uniquetrait.png"
+    },
+    {
+      "id": "alistar19-uniquetrait",
+      "apiName": "DA_Alistar19_UniqueTrait",
+      "name": "乡村音乐",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/alistar19-uniquetrait.png"
+    },
+    {
+      "id": "amumu19-uniquetrait",
+      "apiName": "DA_Amumu19_UniqueTrait",
+      "name": "EMO",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/amumu19-uniquetrait.png"
+    },
+    {
+      "id": "baronnashor19-uniquetrait",
+      "apiName": "DA_BaronNashor19_UniqueTrait",
+      "name": "一只怪乐团",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/baronnashor19-uniquetrait.png"
+    },
+    {
+      "id": "demonvision19",
+      "apiName": "DA_DemonVision19",
+      "name": "摇滚恶魔",
+      "breakpoints": [
+        3,
+        4,
+        5,
+        7
+      ],
+      "unique": false,
+      "icon": "/tft/traits/demonvision19.png"
+    },
+    {
+      "id": "drmundo19-uniquetrait",
+      "apiName": "DA_DrMundo19_UniqueTrait",
+      "name": "唱片大亨",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/drmundo19-uniquetrait.png"
+    },
+    {
+      "id": "edm19",
+      "apiName": "DA_EDM19",
+      "name": "电子舞曲",
+      "breakpoints": [
+        2
+      ],
+      "unique": false,
+      "icon": "/tft/traits/edm19.png"
+    },
+    {
+      "id": "garen19-uniquetrait",
+      "apiName": "DA_Garen19_UniqueTrait",
+      "name": "合成器浪潮",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/garen19-uniquetrait.png"
+    },
+    {
+      "id": "glitterbomb19",
+      "apiName": "DA_GlitterBomb19",
+      "name": "高能流行",
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "unique": false,
+      "icon": "/tft/traits/glitterbomb19.png"
+    },
+    {
+      "id": "gwen19-uniquetrait",
+      "apiName": "DA_Gwen19_UniqueTrait",
+      "name": "灵罗吉他",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/gwen19-uniquetrait.png"
+    },
+    {
+      "id": "heartsteel19",
+      "apiName": "DA_Heartsteel19",
+      "name": "心之钢",
+      "breakpoints": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "unique": false,
+      "icon": "/tft/traits/heartsteel19.png"
+    },
+    {
+      "id": "heavenscale19",
+      "apiName": "DA_Heavenscale19",
+      "name": "国风",
+      "breakpoints": [
+        2,
+        3,
+        4
+      ],
+      "unique": false,
+      "icon": "/tft/traits/heavenscale19.png"
+    },
+    {
+      "id": "illbeats19",
+      "apiName": "DA_Illbeats19",
+      "name": "大触打击乐",
+      "breakpoints": [
+        2,
+        3,
+        4
+      ],
+      "unique": false,
+      "icon": "/tft/traits/illbeats19.png"
+    },
+    {
+      "id": "ionicspark19",
+      "apiName": "DA_IonicSpark19",
+      "name": "离子火花",
+      "breakpoints": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "unique": false,
+      "icon": "/tft/traits/ionicspark19.png"
+    },
+    {
+      "id": "janna19-uniquetrait",
+      "apiName": "DA_Janna19_UniqueTrait",
+      "name": "乐风仙子",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/janna19-uniquetrait.png"
+    },
+    {
+      "id": "jazz19",
+      "apiName": "DA_Jazz19",
+      "name": "爵士乐",
+      "breakpoints": [
+        2,
+        3,
+        4
+      ],
+      "unique": false,
+      "icon": "/tft/traits/jazz19.png"
+    },
+    {
+      "id": "kda19",
+      "apiName": "DA_KDA19",
+      "name": "K/DA",
+      "breakpoints": [
+        3,
+        5,
+        7,
+        10,
+        13,
+        15,
+        21
+      ],
+      "unique": false,
+      "icon": "/tft/traits/kda19.png"
+    },
+    {
+      "id": "malzahar19-uniquetrait",
+      "apiName": "DA_Malzahar19_UniqueTrait",
+      "name": "作曲家",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/malzahar19-uniquetrait.png"
+    },
+    {
+      "id": "missfortune19-uniquetrait",
+      "apiName": "DA_MissFortune19_UniqueTrait",
+      "name": "8比特音乐",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/missfortune19-uniquetrait.png"
+    },
+    {
+      "id": "nidalee19-uniquetrait",
+      "apiName": "DA_Nidalee19_UniqueTrait",
+      "name": "马里亚奇",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/nidalee19-uniquetrait.png"
+    },
+    {
+      "id": "nunu19-uniquetrait",
+      "apiName": "DA_Nunu19_UniqueTrait",
+      "name": "迪斯科",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/nunu19-uniquetrait.png"
+    },
+    {
+      "id": "oceansong19",
+      "apiName": "DA_OceanSong19",
+      "name": "海之歌",
+      "breakpoints": [
+        3,
+        5,
+        7
+      ],
+      "unique": false,
+      "icon": "/tft/traits/oceansong19.png"
+    },
+    {
+      "id": "pentakill19",
+      "apiName": "DA_Pentakill19",
+      "name": "五杀乐队",
+      "breakpoints": [
+        3,
+        5,
+        7
+      ],
+      "unique": false,
+      "icon": "/tft/traits/pentakill19.png"
+    },
+    {
+      "id": "rakan19-uniquetrait",
+      "apiName": "DA_Rakan19_UniqueTrait",
+      "name": "幻翎BOYS",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/rakan19-uniquetrait.png"
+    },
+    {
+      "id": "rell19-uniquetrait",
+      "apiName": "DA_Rell19_UniqueTrait",
+      "name": "节奏大师",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/rell19-uniquetrait.png"
+    },
+    {
+      "id": "rnb19",
+      "apiName": "DA_RnB19",
+      "name": "R&B",
+      "breakpoints": [
+        1,
+        2
+      ],
+      "unique": false,
+      "icon": "/tft/traits/rnb19.png"
+    },
+    {
+      "id": "seraphine19-indietrait",
+      "apiName": "DA_Seraphine19_IndieTrait",
+      "name": "独立音乐人",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/seraphine19-indietrait.png"
+    },
+    {
+      "id": "seraphine19-risingstartrait",
+      "apiName": "DA_Seraphine19_RisingStarTrait",
+      "name": "明日新星",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/seraphine19-risingstartrait.png"
+    },
+    {
+      "id": "seraphine19-superstartrait",
+      "apiName": "DA_Seraphine19_SuperstarTrait",
+      "name": "超级巨星",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/seraphine19-superstartrait.png"
+    },
+    {
+      "id": "sona19-uniquetrait",
+      "apiName": "DA_Sona19_UniqueTrait",
+      "name": "音乐总监",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/sona19-uniquetrait.png"
+    },
+    {
+      "id": "teemo19-uniquetrait",
+      "apiName": "DA_Teemo19_UniqueTrait",
+      "name": "气氛大王",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/teemo19-uniquetrait.png"
+    },
+    {
+      "id": "truedamage19",
+      "apiName": "DA_TrueDamage19",
+      "name": "真实伤害",
+      "breakpoints": [
+        3,
+        5
+      ],
+      "unique": false,
+      "icon": "/tft/traits/truedamage19.png"
+    },
+    {
+      "id": "twistedfate19-uniquetrait",
+      "apiName": "DA_TwistedFate19_UniqueTrait",
+      "name": "探戈",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/twistedfate19-uniquetrait.png"
+    },
+    {
+      "id": "virtuosos19",
+      "apiName": "DA_Virtuosos19",
+      "name": "古典乐",
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "unique": false,
+      "icon": "/tft/traits/virtuosos19.png"
+    },
+    {
+      "id": "zeri19-uniquetrait",
+      "apiName": "DA_Zeri19_UniqueTrait",
+      "name": "哥特",
+      "breakpoints": [
+        1
+      ],
+      "unique": true,
+      "icon": "/tft/traits/zeri19-uniquetrait.png"
+    },
+    {
+      "id": "arcanist19",
+      "apiName": "DA_Arcanist19",
+      "name": "法师",
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "unique": false,
+      "icon": "/tft/traits/arcanist19.png"
+    },
+    {
+      "id": "bodyguard19",
+      "apiName": "DA_Bodyguard19",
+      "name": "护卫",
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "unique": false,
+      "icon": "/tft/traits/bodyguard19.png"
+    },
+    {
+      "id": "choreographer19",
+      "apiName": "DA_Choreographer19",
+      "name": "编舞师",
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "unique": false,
+      "icon": "/tft/traits/choreographer19.png"
+    },
+    {
+      "id": "collab19",
+      "apiName": "DA_Collab19",
+      "name": "合奏",
+      "breakpoints": [
+        3,
+        5
+      ],
+      "unique": false,
+      "icon": "/tft/traits/collab19.png"
+    },
+    {
+      "id": "encore19",
+      "apiName": "DA_Encore19",
+      "name": "安可",
+      "breakpoints": [
+        2,
+        4
+      ],
+      "unique": false,
+      "icon": "/tft/traits/encore19.png"
+    },
+    {
+      "id": "frontman19",
+      "apiName": "DA_Frontman19",
+      "name": "主唱",
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "unique": false,
+      "icon": "/tft/traits/frontman19.png"
+    },
+    {
+      "id": "hitmaker19",
+      "apiName": "DA_Hitmaker19",
+      "name": "音乐制作人",
+      "breakpoints": [
+        2,
+        4
+      ],
+      "unique": false,
+      "icon": "/tft/traits/hitmaker19.png"
+    },
+    {
+      "id": "juggernaut19",
+      "apiName": "DA_Juggernaut19",
+      "name": "主宰",
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "unique": false,
+      "icon": "/tft/traits/juggernaut19.png"
+    },
+    {
+      "id": "manager19",
+      "apiName": "DA_Manager19",
+      "name": "经纪人",
+      "breakpoints": [
+        2,
+        3,
+        4
+      ],
+      "unique": false,
+      "icon": "/tft/traits/manager19.png"
+    },
+    {
+      "id": "mosher19",
+      "apiName": "DA_Mosher19",
+      "name": "舞者",
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "unique": false,
+      "icon": "/tft/traits/mosher19.png"
+    },
+    {
+      "id": "prodigy19",
+      "apiName": "DA_Prodigy19",
+      "name": "天才",
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "unique": false,
+      "icon": "/tft/traits/prodigy19.png"
+    },
+    {
+      "id": "renegade19",
+      "apiName": "DA_Renegade19",
+      "name": "非主流",
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "unique": false,
+      "icon": "/tft/traits/renegade19.png"
+    },
+    {
+      "id": "swiftstriker19",
+      "apiName": "DA_Swiftstriker19",
+      "name": "迅击鼓手",
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "unique": false,
+      "icon": "/tft/traits/swiftstriker19.png"
+    },
+    {
+      "id": "trickshot19",
+      "apiName": "DA_Trickshot19",
+      "name": "花式射手",
+      "breakpoints": [
+        2,
+        3,
+        4
+      ],
+      "unique": false,
+      "icon": "/tft/traits/trickshot19.png"
+    }
+  ],
+  "champions": [
+    {
+      "id": "19-ahri",
+      "apiName": "DA_19_Ahri",
+      "name": "阿狸",
+      "cost": 4,
+      "traits": [
+        "K/DA",
+        "编舞师"
+      ],
+      "traitWeights": {
+        "K/DA": 1,
+        "编舞师": 1
+      },
+      "image": "/tft/champions/19-ahri.png",
+      "group": "阿狸",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "akalikda19",
+      "apiName": "DA_AkaliKDA19",
+      "name": "阿卡丽",
+      "cost": 5,
+      "traits": [
+        "K/DA"
+      ],
+      "traitWeights": {
+        "K/DA": 1
+      },
+      "image": "/tft/champions/akalikda19.png",
+      "group": "阿卡丽",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "akali-truedamage19",
+      "apiName": "DA_Akali_TrueDamage19",
+      "name": "阿卡丽",
+      "cost": 5,
+      "traits": [
+        "真实伤害",
+        "说唱女王"
+      ],
+      "traitWeights": {
+        "真实伤害": 1,
+        "说唱女王": 1
+      },
+      "image": "/tft/champions/akali-truedamage19.png",
+      "group": "阿卡丽",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "alistar19",
+      "apiName": "DA_Alistar19",
+      "name": "阿利斯塔",
+      "cost": 4,
+      "traits": [
+        "乡村音乐"
+      ],
+      "traitWeights": {
+        "乡村音乐": 1
+      },
+      "image": "/tft/champions/alistar19.png",
+      "group": "阿利斯塔",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "alune19",
+      "apiName": "DA_Alune19",
+      "name": "拉露恩",
+      "cost": 4,
+      "traits": [
+        "心之钢",
+        "经纪人",
+        "天才"
+      ],
+      "traitWeights": {
+        "心之钢": 1,
+        "经纪人": 1,
+        "天才": 1
+      },
+      "image": "/tft/champions/alune19.png",
+      "group": "拉露恩",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "amumu19",
+      "apiName": "DA_Amumu19",
+      "name": "阿木木",
+      "cost": 3,
+      "traits": [
+        "EMO"
+      ],
+      "traitWeights": {
+        "EMO": 1
+      },
+      "image": "/tft/champions/amumu19.png",
+      "group": "阿木木",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "annie19",
+      "apiName": "DA_Annie19",
+      "name": "安妮",
+      "cost": 2,
+      "traits": [
+        "离子火花",
+        "法师",
+        "主宰"
+      ],
+      "traitWeights": {
+        "离子火花": 1,
+        "法师": 1,
+        "主宰": 1
+      },
+      "image": "/tft/champions/annie19.png",
+      "group": "安妮",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "aphelios19",
+      "apiName": "DA_Aphelios19",
+      "name": "厄斐琉斯",
+      "cost": 5,
+      "traits": [
+        "心之钢"
+      ],
+      "traitWeights": {
+        "心之钢": 1
+      },
+      "image": "/tft/champions/aphelios19.png",
+      "group": "厄斐琉斯",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "ashe19",
+      "apiName": "DA_Ashe19",
+      "name": "艾希",
+      "cost": 2,
+      "traits": [
+        "海之歌",
+        "迅击鼓手"
+      ],
+      "traitWeights": {
+        "海之歌": 1,
+        "迅击鼓手": 1
+      },
+      "image": "/tft/champions/ashe19.png",
+      "group": "艾希",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "aurora19",
+      "apiName": "DA_Aurora19",
+      "name": "阿萝拉",
+      "cost": 4,
+      "traits": [
+        "离子火花",
+        "非主流"
+      ],
+      "traitWeights": {
+        "离子火花": 1,
+        "非主流": 1
+      },
+      "image": "/tft/champions/aurora19.png",
+      "group": "阿萝拉",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "bard19",
+      "apiName": "DA_Bard19",
+      "name": "巴德",
+      "cost": 3,
+      "traits": [
+        "爵士乐",
+        "迅击鼓手"
+      ],
+      "traitWeights": {
+        "爵士乐": 1,
+        "迅击鼓手": 1
+      },
+      "image": "/tft/champions/bard19.png",
+      "group": "巴德",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "baronnashor19",
+      "apiName": "DA_BaronNashor19",
+      "name": "纳什男爵",
+      "cost": 7,
+      "traits": [
+        "一只怪乐团"
+      ],
+      "traitWeights": {
+        "一只怪乐团": 1
+      },
+      "image": "/tft/champions/baronnashor19.png",
+      "group": "纳什男爵",
+      "slots": 2,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "braum19",
+      "apiName": "DA_Braum19",
+      "name": "布隆",
+      "cost": 3,
+      "traits": [
+        "大触打击乐",
+        "主宰"
+      ],
+      "traitWeights": {
+        "大触打击乐": 1,
+        "主宰": 1
+      },
+      "image": "/tft/champions/braum19.png",
+      "group": "布隆",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "briar19",
+      "apiName": "DA_Briar19",
+      "name": "贝蕾亚",
+      "cost": 3,
+      "traits": [
+        "离子火花",
+        "舞者"
+      ],
+      "traitWeights": {
+        "离子火花": 1,
+        "舞者": 1
+      },
+      "image": "/tft/champions/briar19.png",
+      "group": "贝蕾亚",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "camille19",
+      "apiName": "DA_Camille19",
+      "name": "卡蜜尔",
+      "cost": 2,
+      "traits": [
+        "摇滚恶魔",
+        "舞者"
+      ],
+      "traitWeights": {
+        "摇滚恶魔": 1,
+        "舞者": 1
+      },
+      "image": "/tft/champions/camille19.png",
+      "group": "卡蜜尔",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "draven19",
+      "apiName": "DA_Draven19",
+      "name": "德莱文",
+      "cost": 3,
+      "traits": [
+        "大触打击乐",
+        "花式射手"
+      ],
+      "traitWeights": {
+        "大触打击乐": 1,
+        "花式射手": 1
+      },
+      "image": "/tft/champions/draven19.png",
+      "group": "德莱文",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "drmundo19",
+      "apiName": "DA_DrMundo19",
+      "name": "蒙多医生",
+      "cost": 5,
+      "traits": [
+        "唱片大亨",
+        "经纪人"
+      ],
+      "traitWeights": {
+        "唱片大亨": 1,
+        "经纪人": 1
+      },
+      "image": "/tft/champions/drmundo19.png",
+      "group": "蒙多医生",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "ekko19",
+      "apiName": "DA_Ekko19",
+      "name": "艾克",
+      "cost": 3,
+      "traits": [
+        "真实伤害",
+        "主宰",
+        "天才"
+      ],
+      "traitWeights": {
+        "真实伤害": 1,
+        "主宰": 1,
+        "天才": 1
+      },
+      "image": "/tft/champions/ekko19.png",
+      "group": "艾克",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "elise19",
+      "apiName": "DA_Elise19",
+      "name": "伊莉丝",
+      "cost": 1,
+      "traits": [
+        "离子火花",
+        "主唱"
+      ],
+      "traitWeights": {
+        "离子火花": 1,
+        "主唱": 1
+      },
+      "image": "/tft/champions/elise19.png",
+      "group": "伊莉丝",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "evelynn19",
+      "apiName": "DA_Evelynn19",
+      "name": "伊芙琳",
+      "cost": 3,
+      "traits": [
+        "K/DA",
+        "非主流"
+      ],
+      "traitWeights": {
+        "K/DA": 1,
+        "非主流": 1
+      },
+      "image": "/tft/champions/evelynn19.png",
+      "group": "伊芙琳",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "ezreal19",
+      "apiName": "DA_Ezreal19",
+      "name": "伊泽瑞尔",
+      "cost": 2,
+      "traits": [
+        "心之钢",
+        "安可"
+      ],
+      "traitWeights": {
+        "心之钢": 1,
+        "安可": 1
+      },
+      "image": "/tft/champions/ezreal19.png",
+      "group": "伊泽瑞尔",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "galio19",
+      "apiName": "DA_Galio19",
+      "name": "加里奥",
+      "cost": 3,
+      "traits": [
+        "爵士乐",
+        "主唱"
+      ],
+      "traitWeights": {
+        "爵士乐": 1,
+        "主唱": 1
+      },
+      "image": "/tft/champions/galio19.png",
+      "group": "加里奥",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "garen19",
+      "apiName": "DA_Garen19",
+      "name": "盖伦",
+      "cost": 4,
+      "traits": [
+        "合成器浪潮",
+        "编舞师"
+      ],
+      "traitWeights": {
+        "合成器浪潮": 1,
+        "编舞师": 1
+      },
+      "image": "/tft/champions/garen19.png",
+      "group": "盖伦",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "gnar19",
+      "apiName": "DA_Gnar19",
+      "name": "纳尔",
+      "cost": 1,
+      "traits": [
+        "五杀乐队",
+        "花式射手"
+      ],
+      "traitWeights": {
+        "五杀乐队": 1,
+        "花式射手": 1
+      },
+      "image": "/tft/champions/gnar19.png",
+      "group": "纳尔",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "gragas19",
+      "apiName": "DA_Gragas19",
+      "name": "古拉加斯",
+      "cost": 2,
+      "traits": [
+        "K/DA",
+        "主宰"
+      ],
+      "traitWeights": {
+        "K/DA": 1,
+        "主宰": 1
+      },
+      "image": "/tft/champions/gragas19.png",
+      "group": "古拉加斯",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "graves19",
+      "apiName": "DA_Graves19",
+      "name": "格雷福斯",
+      "cost": 4,
+      "traits": [
+        "海之歌",
+        "非主流"
+      ],
+      "traitWeights": {
+        "海之歌": 1,
+        "非主流": 1
+      },
+      "image": "/tft/champions/graves19.png",
+      "group": "格雷福斯",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "gwen19",
+      "apiName": "DA_Gwen19",
+      "name": "格温",
+      "cost": 5,
+      "traits": [
+        "离子火花",
+        "灵罗吉他"
+      ],
+      "traitWeights": {
+        "离子火花": 1,
+        "灵罗吉他": 1
+      },
+      "image": "/tft/champions/gwen19.png",
+      "group": "格温",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "illaoi19",
+      "apiName": "DA_Illaoi19",
+      "name": "俄洛伊",
+      "cost": 2,
+      "traits": [
+        "大触打击乐",
+        "主唱"
+      ],
+      "traitWeights": {
+        "大触打击乐": 1,
+        "主唱": 1
+      },
+      "image": "/tft/champions/illaoi19.png",
+      "group": "俄洛伊",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "janna19",
+      "apiName": "DA_Janna19",
+      "name": "迦娜",
+      "cost": 5,
+      "traits": [
+        "乐风仙子",
+        "国风",
+        "天才"
+      ],
+      "traitWeights": {
+        "乐风仙子": 1,
+        "国风": 1,
+        "天才": 1
+      },
+      "image": "/tft/champions/janna19.png",
+      "group": "迦娜",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "jax19",
+      "apiName": "DA_Jax19",
+      "name": "贾克斯",
+      "cost": 2,
+      "traits": [
+        "电子舞曲",
+        "护卫",
+        "迅击鼓手"
+      ],
+      "traitWeights": {
+        "电子舞曲": 1,
+        "护卫": 1,
+        "迅击鼓手": 1
+      },
+      "image": "/tft/champions/jax19.png",
+      "group": "贾克斯",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "jhin19",
+      "apiName": "DA_Jhin19",
+      "name": "烬",
+      "cost": 4,
+      "traits": [
+        "古典乐",
+        "安可"
+      ],
+      "traitWeights": {
+        "古典乐": 1,
+        "安可": 1
+      },
+      "image": "/tft/champions/jhin19.png",
+      "group": "烬",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "jinx19",
+      "apiName": "DA_Jinx19",
+      "name": "金克丝",
+      "cost": 4,
+      "traits": [
+        "离子火花",
+        "音乐制作人"
+      ],
+      "traitWeights": {
+        "离子火花": 1,
+        "音乐制作人": 1
+      },
+      "image": "/tft/champions/jinx19.png",
+      "group": "金克丝",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "kaisa19",
+      "apiName": "DA_Kaisa19",
+      "name": "卡莎",
+      "cost": 3,
+      "traits": [
+        "K/DA",
+        "花式射手"
+      ],
+      "traitWeights": {
+        "K/DA": 1,
+        "花式射手": 1
+      },
+      "image": "/tft/champions/kaisa19.png",
+      "group": "卡莎",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "karthus19",
+      "apiName": "DA_Karthus19",
+      "name": "卡尔萨斯",
+      "cost": 2,
+      "traits": [
+        "五杀乐队",
+        "法师"
+      ],
+      "traitWeights": {
+        "五杀乐队": 1,
+        "法师": 1
+      },
+      "image": "/tft/champions/karthus19.png",
+      "group": "卡尔萨斯",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "katarina19",
+      "apiName": "DA_Katarina19",
+      "name": "卡特琳娜",
+      "cost": 1,
+      "traits": [
+        "古典乐",
+        "舞者"
+      ],
+      "traitWeights": {
+        "古典乐": 1,
+        "舞者": 1
+      },
+      "image": "/tft/champions/katarina19.png",
+      "group": "卡特琳娜",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "kayle19",
+      "apiName": "DA_Kayle19",
+      "name": "凯尔",
+      "cost": 4,
+      "traits": [
+        "五杀乐队",
+        "迅击鼓手"
+      ],
+      "traitWeights": {
+        "五杀乐队": 1,
+        "迅击鼓手": 1
+      },
+      "image": "/tft/champions/kayle19.png",
+      "group": "凯尔",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "kayn19",
+      "apiName": "DA_Kayn19",
+      "name": "凯隐",
+      "cost": 1,
+      "traits": [
+        "心之钢",
+        "舞者"
+      ],
+      "traitWeights": {
+        "心之钢": 1,
+        "舞者": 1
+      },
+      "image": "/tft/champions/kayn19.png",
+      "group": "凯隐",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "kennen19",
+      "apiName": "DA_Kennen19",
+      "name": "凯南",
+      "cost": 1,
+      "traits": [
+        "真实伤害",
+        "护卫"
+      ],
+      "traitWeights": {
+        "真实伤害": 1,
+        "护卫": 1
+      },
+      "image": "/tft/champions/kennen19.png",
+      "group": "凯南",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "kobuko19",
+      "apiName": "DA_Kobuko19",
+      "name": "可酷伯",
+      "cost": 1,
+      "traits": [
+        "高能流行",
+        "主唱"
+      ],
+      "traitWeights": {
+        "高能流行": 1,
+        "主唱": 1
+      },
+      "image": "/tft/champions/kobuko19.png",
+      "group": "可酷伯",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "ksante19",
+      "apiName": "DA_KSante19",
+      "name": "奎桑提",
+      "cost": 3,
+      "traits": [
+        "心之钢",
+        "护卫"
+      ],
+      "traitWeights": {
+        "心之钢": 1,
+        "护卫": 1
+      },
+      "image": "/tft/champions/ksante19.png",
+      "group": "奎桑提",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "leesin19",
+      "apiName": "DA_LeeSin19",
+      "name": "李青",
+      "cost": 5,
+      "traits": [
+        "国风"
+      ],
+      "traitWeights": {
+        "国风": 1
+      },
+      "image": "/tft/champions/leesin19.png",
+      "group": "李青",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "leona19",
+      "apiName": "DA_Leona19",
+      "name": "蕾欧娜",
+      "cost": 4,
+      "traits": [
+        "K/DA",
+        "护卫",
+        "经纪人"
+      ],
+      "traitWeights": {
+        "K/DA": 1,
+        "护卫": 1,
+        "经纪人": 1
+      },
+      "image": "/tft/champions/leona19.png",
+      "group": "蕾欧娜",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "lillia19",
+      "apiName": "DA_Lillia19",
+      "name": "莉莉娅",
+      "cost": 1,
+      "traits": [
+        "K/DA",
+        "护卫"
+      ],
+      "traitWeights": {
+        "K/DA": 1,
+        "护卫": 1
+      },
+      "image": "/tft/champions/lillia19.png",
+      "group": "莉莉娅",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "locke19",
+      "apiName": "DA_Locke19",
+      "name": "洛克",
+      "cost": 4,
+      "traits": [
+        "摇滚恶魔",
+        "迅击鼓手"
+      ],
+      "traitWeights": {
+        "摇滚恶魔": 1,
+        "迅击鼓手": 1
+      },
+      "image": "/tft/champions/locke19.png",
+      "group": "洛克",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "lucian19",
+      "apiName": "DA_Lucian19",
+      "name": "卢锡安",
+      "cost": 2,
+      "traits": [
+        "爵士乐",
+        "音乐制作人",
+        "安可"
+      ],
+      "traitWeights": {
+        "爵士乐": 1,
+        "音乐制作人": 1,
+        "安可": 1
+      },
+      "image": "/tft/champions/lucian19.png",
+      "group": "卢锡安",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "lulu19",
+      "apiName": "DA_Lulu19",
+      "name": "璐璐",
+      "cost": 2,
+      "traits": [
+        "高能流行",
+        "编舞师"
+      ],
+      "traitWeights": {
+        "高能流行": 1,
+        "编舞师": 1
+      },
+      "image": "/tft/champions/lulu19.png",
+      "group": "璐璐",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "lux19",
+      "apiName": "DA_Lux19",
+      "name": "拉克丝",
+      "cost": 2,
+      "traits": [
+        "离子火花",
+        "天才"
+      ],
+      "traitWeights": {
+        "离子火花": 1,
+        "天才": 1
+      },
+      "image": "/tft/champions/lux19.png",
+      "group": "拉克丝",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "malzahar19",
+      "apiName": "DA_Malzahar19",
+      "name": "玛尔扎哈",
+      "cost": 3,
+      "traits": [
+        "作曲家",
+        "天才"
+      ],
+      "traitWeights": {
+        "作曲家": 1,
+        "天才": 1
+      },
+      "image": "/tft/champions/malzahar19.png",
+      "group": "玛尔扎哈",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "mel19",
+      "apiName": "DA_Mel19",
+      "name": "梅尔",
+      "cost": 4,
+      "traits": [
+        "R&B",
+        "法师"
+      ],
+      "traitWeights": {
+        "R&B": 1,
+        "法师": 1
+      },
+      "image": "/tft/champions/mel19.png",
+      "group": "梅尔",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "missfortune19",
+      "apiName": "DA_MissFortune19",
+      "name": "厄运小姐",
+      "cost": 5,
+      "traits": [
+        "8比特音乐",
+        "音乐制作人"
+      ],
+      "traitWeights": {
+        "8比特音乐": 1,
+        "音乐制作人": 1
+      },
+      "image": "/tft/champions/missfortune19.png",
+      "group": "厄运小姐",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "mordekaiser19",
+      "apiName": "DA_Mordekaiser19",
+      "name": "莫德凯撒",
+      "cost": 5,
+      "traits": [
+        "五杀乐队"
+      ],
+      "traitWeights": {
+        "五杀乐队": 1
+      },
+      "image": "/tft/champions/mordekaiser19.png",
+      "group": "莫德凯撒",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "nasus19",
+      "apiName": "DA_Nasus19",
+      "name": "内瑟斯",
+      "cost": 2,
+      "traits": [
+        "古典乐",
+        "护卫"
+      ],
+      "traitWeights": {
+        "古典乐": 1,
+        "护卫": 1
+      },
+      "image": "/tft/champions/nasus19.png",
+      "group": "内瑟斯",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "neeko19",
+      "apiName": "DA_Neeko19",
+      "name": "妮蔻",
+      "cost": 1,
+      "traits": [
+        "K/DA",
+        "安可",
+        "天才"
+      ],
+      "traitWeights": {
+        "K/DA": 1,
+        "安可": 1,
+        "天才": 1
+      },
+      "image": "/tft/champions/neeko19.png",
+      "group": "妮蔻",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "nidalee19",
+      "apiName": "DA_Nidalee19",
+      "name": "奈德丽",
+      "cost": 5,
+      "traits": [
+        "马里亚奇",
+        "编舞师"
+      ],
+      "traitWeights": {
+        "马里亚奇": 1,
+        "编舞师": 1
+      },
+      "image": "/tft/champions/nidalee19.png",
+      "group": "奈德丽",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "nunu19",
+      "apiName": "DA_Nunu19",
+      "name": "努努和威朗普",
+      "cost": 5,
+      "traits": [
+        "迪斯科",
+        "主唱"
+      ],
+      "traitWeights": {
+        "迪斯科": 1,
+        "主唱": 1
+      },
+      "image": "/tft/champions/nunu19.png",
+      "group": "努努和威朗普",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "olaf19",
+      "apiName": "DA_Olaf19",
+      "name": "奥拉夫",
+      "cost": 1,
+      "traits": [
+        "五杀乐队",
+        "摇滚恶魔",
+        "主宰"
+      ],
+      "traitWeights": {
+        "五杀乐队": 1,
+        "摇滚恶魔": 1,
+        "主宰": 1
+      },
+      "image": "/tft/champions/olaf19.png",
+      "group": "奥拉夫",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "pyke19",
+      "apiName": "DA_Pyke19",
+      "name": "派克",
+      "cost": 5,
+      "traits": [
+        "摇滚恶魔",
+        "非主流"
+      ],
+      "traitWeights": {
+        "摇滚恶魔": 1,
+        "非主流": 1
+      },
+      "image": "/tft/champions/pyke19.png",
+      "group": "派克",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "qiyana19",
+      "apiName": "DA_Qiyana19",
+      "name": "奇亚娜",
+      "cost": 2,
+      "traits": [
+        "真实伤害",
+        "非主流"
+      ],
+      "traitWeights": {
+        "真实伤害": 1,
+        "非主流": 1
+      },
+      "image": "/tft/champions/qiyana19.png",
+      "group": "奇亚娜",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "rakan19",
+      "apiName": "DA_Rakan19",
+      "name": "洛",
+      "cost": 7,
+      "traits": [
+        "幻翎BOYS",
+        "编舞师"
+      ],
+      "traitWeights": {
+        "幻翎BOYS": 1,
+        "编舞师": 1
+      },
+      "image": "/tft/champions/rakan19.png",
+      "group": "洛",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "rell19",
+      "apiName": "DA_Rell19",
+      "name": "芮尔",
+      "cost": 5,
+      "traits": [
+        "R&B",
+        "节奏大师"
+      ],
+      "traitWeights": {
+        "R&B": 1,
+        "节奏大师": 1
+      },
+      "image": "/tft/champions/rell19.png",
+      "group": "芮尔",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "renataglasc19",
+      "apiName": "DA_RenataGlasc19",
+      "name": "烈娜塔·戈拉斯克",
+      "cost": 2,
+      "traits": [
+        "古典乐",
+        "编舞师"
+      ],
+      "traitWeights": {
+        "古典乐": 1,
+        "编舞师": 1
+      },
+      "image": "/tft/champions/renataglasc19.png",
+      "group": "烈娜塔·戈拉斯克",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "renekton19",
+      "apiName": "DA_Renekton19",
+      "name": "雷克顿",
+      "cost": 2,
+      "traits": [
+        "海之歌",
+        "主唱"
+      ],
+      "traitWeights": {
+        "海之歌": 1,
+        "主唱": 1
+      },
+      "image": "/tft/champions/renekton19.png",
+      "group": "雷克顿",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "samira19",
+      "apiName": "DA_Samira19",
+      "name": "莎弥拉",
+      "cost": 2,
+      "traits": [
+        "古典乐",
+        "非主流",
+        "花式射手"
+      ],
+      "traitWeights": {
+        "古典乐": 1,
+        "非主流": 1,
+        "花式射手": 1
+      },
+      "image": "/tft/champions/samira19.png",
+      "group": "莎弥拉",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "senna19",
+      "apiName": "DA_Senna19",
+      "name": "赛娜",
+      "cost": 3,
+      "traits": [
+        "真实伤害",
+        "音乐制作人"
+      ],
+      "traitWeights": {
+        "真实伤害": 1,
+        "音乐制作人": 1
+      },
+      "image": "/tft/champions/senna19.png",
+      "group": "赛娜",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "seraphine19-indie",
+      "apiName": "DA_Seraphine19_Indie",
+      "name": "萨勒芬妮",
+      "cost": 2,
+      "traits": [
+        "独立音乐人"
+      ],
+      "traitWeights": {
+        "独立音乐人": 1
+      },
+      "image": "/tft/champions/seraphine19-indie.png",
+      "group": "萨勒芬妮",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "sett19",
+      "apiName": "DA_Sett19",
+      "name": "瑟提",
+      "cost": 1,
+      "traits": [
+        "心之钢",
+        "主唱"
+      ],
+      "traitWeights": {
+        "心之钢": 1,
+        "主唱": 1
+      },
+      "image": "/tft/champions/sett19.png",
+      "group": "瑟提",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "shyvana19",
+      "apiName": "DA_Shyvana19",
+      "name": "希瓦娜",
+      "cost": 4,
+      "traits": [
+        "离子火花",
+        "主唱"
+      ],
+      "traitWeights": {
+        "离子火花": 1,
+        "主唱": 1
+      },
+      "image": "/tft/champions/shyvana19.png",
+      "group": "希瓦娜",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "smeech19",
+      "apiName": "DA_Smeech19",
+      "name": "史密奇",
+      "cost": 7,
+      "traits": [
+        "爵士乐",
+        "舞者"
+      ],
+      "traitWeights": {
+        "爵士乐": 1,
+        "舞者": 1
+      },
+      "image": "/tft/champions/smeech19.png",
+      "group": "史密奇",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "sona19-kda19",
+      "apiName": "DA_Sona19",
+      "name": "娑娜",
+      "cost": 7,
+      "traits": [
+        "音乐总监",
+        "合奏",
+        "K/DA"
+      ],
+      "traitWeights": {
+        "音乐总监": 1,
+        "合奏": 1,
+        "K/DA": 1
+      },
+      "image": "/tft/champions/sona19.png",
+      "group": "娑娜",
+      "slots": 0,
+      "unlock": true,
+      "featured": "K/DA"
+    },
+    {
+      "id": "sona19-heartsteel19",
+      "apiName": "DA_Sona19",
+      "name": "娑娜",
+      "cost": 7,
+      "traits": [
+        "音乐总监",
+        "合奏",
+        "心之钢"
+      ],
+      "traitWeights": {
+        "音乐总监": 1,
+        "合奏": 1,
+        "心之钢": 1
+      },
+      "image": "/tft/champions/sona19.png",
+      "group": "娑娜",
+      "slots": 0,
+      "unlock": true,
+      "featured": "心之钢"
+    },
+    {
+      "id": "sona19-truedamage19",
+      "apiName": "DA_Sona19",
+      "name": "娑娜",
+      "cost": 7,
+      "traits": [
+        "音乐总监",
+        "合奏",
+        "真实伤害"
+      ],
+      "traitWeights": {
+        "音乐总监": 1,
+        "合奏": 1,
+        "真实伤害": 1
+      },
+      "image": "/tft/champions/sona19.png",
+      "group": "娑娜",
+      "slots": 0,
+      "unlock": true,
+      "featured": "真实伤害"
+    },
+    {
+      "id": "sona19-pentakill19",
+      "apiName": "DA_Sona19",
+      "name": "娑娜",
+      "cost": 7,
+      "traits": [
+        "音乐总监",
+        "合奏",
+        "五杀乐队"
+      ],
+      "traitWeights": {
+        "音乐总监": 1,
+        "合奏": 1,
+        "五杀乐队": 1
+      },
+      "image": "/tft/champions/sona19.png",
+      "group": "娑娜",
+      "slots": 0,
+      "unlock": true,
+      "featured": "五杀乐队"
+    },
+    {
+      "id": "sona19-ionicspark19",
+      "apiName": "DA_Sona19",
+      "name": "娑娜",
+      "cost": 7,
+      "traits": [
+        "音乐总监",
+        "合奏",
+        "离子火花"
+      ],
+      "traitWeights": {
+        "音乐总监": 1,
+        "合奏": 1,
+        "离子火花": 1
+      },
+      "image": "/tft/champions/sona19.png",
+      "group": "娑娜",
+      "slots": 0,
+      "unlock": true,
+      "featured": "离子火花"
+    },
+    {
+      "id": "swain19",
+      "apiName": "DA_Swain19",
+      "name": "斯维因",
+      "cost": 3,
+      "traits": [
+        "摇滚恶魔",
+        "法师",
+        "主唱"
+      ],
+      "traitWeights": {
+        "摇滚恶魔": 1,
+        "法师": 1,
+        "主唱": 1
+      },
+      "image": "/tft/champions/swain19.png",
+      "group": "斯维因",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "syndra19",
+      "apiName": "DA_Syndra19",
+      "name": "辛德拉",
+      "cost": 3,
+      "traits": [
+        "海之歌",
+        "编舞师"
+      ],
+      "traitWeights": {
+        "海之歌": 1,
+        "编舞师": 1
+      },
+      "image": "/tft/champions/syndra19.png",
+      "group": "辛德拉",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "taliyah19",
+      "apiName": "DA_Taliyah19",
+      "name": "塔莉垭",
+      "cost": 5,
+      "traits": [
+        "海之歌",
+        "安可"
+      ],
+      "traitWeights": {
+        "海之歌": 1,
+        "安可": 1
+      },
+      "image": "/tft/champions/taliyah19.png",
+      "group": "塔莉垭",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "taric19",
+      "apiName": "DA_Taric19",
+      "name": "塔里克",
+      "cost": 1,
+      "traits": [
+        "海之歌",
+        "主宰"
+      ],
+      "traitWeights": {
+        "海之歌": 1,
+        "主宰": 1
+      },
+      "image": "/tft/champions/taric19.png",
+      "group": "塔里克",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "teemo19",
+      "apiName": "DA_Teemo19",
+      "name": "提莫",
+      "cost": 5,
+      "traits": [
+        "高能流行",
+        "气氛大王"
+      ],
+      "traitWeights": {
+        "高能流行": 1,
+        "气氛大王": 1
+      },
+      "image": "/tft/champions/teemo19.png",
+      "group": "提莫",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "thresh19",
+      "apiName": "DA_Thresh19",
+      "name": "锤石",
+      "cost": 4,
+      "traits": [
+        "古典乐",
+        "主唱"
+      ],
+      "traitWeights": {
+        "古典乐": 1,
+        "主唱": 1
+      },
+      "image": "/tft/champions/thresh19.png",
+      "group": "锤石",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "tibbers19",
+      "apiName": "DA_Tibbers19",
+      "name": "提伯斯",
+      "cost": 3,
+      "traits": [
+        "离子火花",
+        "护卫"
+      ],
+      "traitWeights": {
+        "离子火花": 1,
+        "护卫": 1
+      },
+      "image": "/tft/champions/tibbers19.png",
+      "group": "提伯斯",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "tristana19",
+      "apiName": "DA_Tristana19",
+      "name": "崔丝塔娜",
+      "cost": 2,
+      "traits": [
+        "高能流行",
+        "音乐制作人"
+      ],
+      "traitWeights": {
+        "高能流行": 1,
+        "音乐制作人": 1
+      },
+      "image": "/tft/champions/tristana19.png",
+      "group": "崔丝塔娜",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "twistedfate19",
+      "apiName": "DA_TwistedFate19",
+      "name": "崔斯特",
+      "cost": 5,
+      "traits": [
+        "探戈",
+        "花式射手"
+      ],
+      "traitWeights": {
+        "探戈": 1,
+        "花式射手": 1
+      },
+      "image": "/tft/champions/twistedfate19.png",
+      "group": "崔斯特",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "varus19",
+      "apiName": "DA_Varus19",
+      "name": "韦鲁斯",
+      "cost": 1,
+      "traits": [
+        "摇滚恶魔",
+        "安可"
+      ],
+      "traitWeights": {
+        "摇滚恶魔": 1,
+        "安可": 1
+      },
+      "image": "/tft/champions/varus19.png",
+      "group": "韦鲁斯",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "vayne19",
+      "apiName": "DA_Vayne19",
+      "name": "薇恩",
+      "cost": 4,
+      "traits": [
+        "摇滚恶魔",
+        "花式射手"
+      ],
+      "traitWeights": {
+        "摇滚恶魔": 1,
+        "花式射手": 1
+      },
+      "image": "/tft/champions/vayne19.png",
+      "group": "薇恩",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "vi19",
+      "apiName": "DA_Vi19",
+      "name": "蔚",
+      "cost": 5,
+      "traits": [
+        "电子舞曲",
+        "主宰"
+      ],
+      "traitWeights": {
+        "电子舞曲": 1,
+        "主宰": 1
+      },
+      "image": "/tft/champions/vi19.png",
+      "group": "蔚",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "viego19",
+      "apiName": "DA_Viego19",
+      "name": "佛耶戈",
+      "cost": 3,
+      "traits": [
+        "五杀乐队",
+        "编舞师",
+        "舞者"
+      ],
+      "traitWeights": {
+        "五杀乐队": 1,
+        "编舞师": 1,
+        "舞者": 1
+      },
+      "image": "/tft/champions/viego19.png",
+      "group": "佛耶戈",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "vladimir19",
+      "apiName": "DA_Vladimir19",
+      "name": "弗拉基米尔",
+      "cost": 5,
+      "traits": [
+        "古典乐",
+        "法师"
+      ],
+      "traitWeights": {
+        "古典乐": 1,
+        "法师": 1
+      },
+      "image": "/tft/champions/vladimir19.png",
+      "group": "弗拉基米尔",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "wukong19",
+      "apiName": "DA_Wukong19",
+      "name": "孙悟空",
+      "cost": 4,
+      "traits": [
+        "国风"
+      ],
+      "traitWeights": {
+        "国风": 1
+      },
+      "image": "/tft/champions/wukong19.png",
+      "group": "孙悟空",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "xayah19",
+      "apiName": "DA_Xayah19",
+      "name": "霞",
+      "cost": 4,
+      "traits": [
+        "国风",
+        "音乐制作人"
+      ],
+      "traitWeights": {
+        "国风": 1,
+        "音乐制作人": 1
+      },
+      "image": "/tft/champions/xayah19.png",
+      "group": "霞",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "yasuo19",
+      "apiName": "DA_Yasuo19",
+      "name": "亚索",
+      "cost": 4,
+      "traits": [
+        "真实伤害",
+        "舞者"
+      ],
+      "traitWeights": {
+        "真实伤害": 1,
+        "舞者": 1
+      },
+      "image": "/tft/champions/yasuo19.png",
+      "group": "亚索",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "yone19",
+      "apiName": "DA_Yone19",
+      "name": "永恩",
+      "cost": 4,
+      "traits": [
+        "心之钢",
+        "舞者"
+      ],
+      "traitWeights": {
+        "心之钢": 1,
+        "舞者": 1
+      },
+      "image": "/tft/champions/yone19.png",
+      "group": "永恩",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "yorick19",
+      "apiName": "DA_Yorick19",
+      "name": "约里克",
+      "cost": 4,
+      "traits": [
+        "五杀乐队",
+        "主宰"
+      ],
+      "traitWeights": {
+        "五杀乐队": 1,
+        "主宰": 1
+      },
+      "image": "/tft/champions/yorick19.png",
+      "group": "约里克",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "yunara19",
+      "apiName": "DA_Yunara19",
+      "name": "芸阿娜",
+      "cost": 1,
+      "traits": [
+        "离子火花",
+        "迅击鼓手"
+      ],
+      "traitWeights": {
+        "离子火花": 1,
+        "迅击鼓手": 1
+      },
+      "image": "/tft/champions/yunara19.png",
+      "group": "芸阿娜",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "yuumi19",
+      "apiName": "DA_Yuumi19",
+      "name": "悠米",
+      "cost": 4,
+      "traits": [
+        "大触打击乐",
+        "安可"
+      ],
+      "traitWeights": {
+        "大触打击乐": 1,
+        "安可": 1
+      },
+      "image": "/tft/champions/yuumi19.png",
+      "group": "悠米",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "zac19",
+      "apiName": "DA_Zac19",
+      "name": "扎克",
+      "cost": 4,
+      "traits": [
+        "海之歌",
+        "主宰"
+      ],
+      "traitWeights": {
+        "海之歌": 1,
+        "主宰": 1
+      },
+      "image": "/tft/champions/zac19.png",
+      "group": "扎克",
+      "slots": 1,
+      "unlock": true,
+      "featured": null
+    },
+    {
+      "id": "zeri19",
+      "apiName": "DA_Zeri19",
+      "name": "泽丽",
+      "cost": 5,
+      "traits": [
+        "哥特",
+        "迅击鼓手"
+      ],
+      "traitWeights": {
+        "哥特": 1,
+        "迅击鼓手": 1
+      },
+      "image": "/tft/champions/zeri19.png",
+      "group": "泽丽",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "ziggs19",
+      "apiName": "DA_Ziggs19",
+      "name": "吉格斯",
+      "cost": 1,
+      "traits": [
+        "高能流行",
+        "法师",
+        "迅击鼓手"
+      ],
+      "traitWeights": {
+        "高能流行": 1,
+        "法师": 1,
+        "迅击鼓手": 1
+      },
+      "image": "/tft/champions/ziggs19.png",
+      "group": "吉格斯",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    },
+    {
+      "id": "zoe19",
+      "apiName": "DA_Zoe19",
+      "name": "佐伊",
+      "cost": 1,
+      "traits": [
+        "海之歌",
+        "法师"
+      ],
+      "traitWeights": {
+        "海之歌": 1,
+        "法师": 1
+      },
+      "image": "/tft/champions/zoe19.png",
+      "group": "佐伊",
+      "slots": 1,
+      "unlock": false,
+      "featured": null
+    }
+  ],
+  "emblems": [
+    {
+      "id": "choreographer19",
+      "name": "编舞师纹章",
+      "shortName": "编舞师",
+      "traitId": "choreographer19",
+      "traitName": "编舞师",
+      "icon": "/tft/emblems/choreographer19.png",
+      "source": "drop"
+    },
+    {
+      "id": "illbeats19",
+      "name": "大触打击乐纹章",
+      "shortName": "大触打击乐",
+      "traitId": "illbeats19",
+      "traitName": "大触打击乐",
+      "icon": "/tft/emblems/illbeats19.png",
+      "source": "craftable"
+    },
+    {
+      "id": "arcanist19",
+      "name": "法师纹章",
+      "shortName": "法师",
+      "traitId": "arcanist19",
+      "traitName": "法师",
+      "icon": "/tft/emblems/arcanist19.png",
+      "source": "craftable"
+    },
+    {
+      "id": "renegade19",
+      "name": "非主流纹章",
+      "shortName": "非主流",
+      "traitId": "renegade19",
+      "traitName": "非主流",
+      "icon": "/tft/emblems/renegade19.png",
+      "source": "craftable"
+    },
+    {
+      "id": "glitterbomb19",
+      "name": "高能流行纹章",
+      "shortName": "高能流行",
+      "traitId": "glitterbomb19",
+      "traitName": "高能流行",
+      "icon": "/tft/emblems/glitterbomb19.png",
+      "source": "drop"
+    },
+    {
+      "id": "virtuosos19",
+      "name": "古典乐纹章",
+      "shortName": "古典乐",
+      "traitId": "virtuosos19",
+      "traitName": "古典乐",
+      "icon": "/tft/emblems/virtuosos19.png",
+      "source": "craftable"
+    },
+    {
+      "id": "oceansong19",
+      "name": "海之歌纹章",
+      "shortName": "海之歌",
+      "traitId": "oceansong19",
+      "traitName": "海之歌",
+      "icon": "/tft/emblems/oceansong19.png",
+      "source": "craftable"
+    },
+    {
+      "id": "bodyguard19",
+      "name": "护卫纹章",
+      "shortName": "护卫",
+      "traitId": "bodyguard19",
+      "traitName": "护卫",
+      "icon": "/tft/emblems/bodyguard19.png",
+      "source": "craftable"
+    },
+    {
+      "id": "manager19",
+      "name": "经纪人纹章",
+      "shortName": "经纪人",
+      "traitId": "manager19",
+      "traitName": "经纪人",
+      "icon": "/tft/emblems/manager19.png",
+      "source": "drop"
+    },
+    {
+      "id": "jazz19",
+      "name": "爵士乐纹章",
+      "shortName": "爵士乐",
+      "traitId": "jazz19",
+      "traitName": "爵士乐",
+      "icon": "/tft/emblems/jazz19.png",
+      "source": "drop"
+    },
+    {
+      "id": "ionicspark19",
+      "name": "离子火花纹章",
+      "shortName": "离子火花",
+      "traitId": "ionicspark19",
+      "traitName": "离子火花",
+      "icon": "/tft/emblems/ionicspark19.png",
+      "source": "craftable"
+    },
+    {
+      "id": "prodigy19",
+      "name": "天才纹章",
+      "shortName": "天才",
+      "traitId": "prodigy19",
+      "traitName": "天才",
+      "icon": "/tft/emblems/prodigy19.png",
+      "source": "craftable"
+    },
+    {
+      "id": "pentakill19",
+      "name": "五杀乐队纹章",
+      "shortName": "五杀乐队",
+      "traitId": "pentakill19",
+      "traitName": "五杀乐队",
+      "icon": "/tft/emblems/pentakill19.png",
+      "source": "craftable"
+    },
+    {
+      "id": "mosher19",
+      "name": "舞者纹章",
+      "shortName": "舞者",
+      "traitId": "mosher19",
+      "traitName": "舞者",
+      "icon": "/tft/emblems/mosher19.png",
+      "source": "craftable"
+    },
+    {
+      "id": "heartsteel19",
+      "name": "心之钢纹章",
+      "shortName": "心之钢",
+      "traitId": "heartsteel19",
+      "traitName": "心之钢",
+      "icon": "/tft/emblems/heartsteel19.png",
+      "source": "craftable"
+    },
+    {
+      "id": "swiftstriker19",
+      "name": "迅击鼓手纹章",
+      "shortName": "迅击鼓手",
+      "traitId": "swiftstriker19",
+      "traitName": "迅击鼓手",
+      "icon": "/tft/emblems/swiftstriker19.png",
+      "source": "craftable"
+    },
+    {
+      "id": "demonvision19",
+      "name": "摇滚恶魔纹章",
+      "shortName": "摇滚恶魔",
+      "traitId": "demonvision19",
+      "traitName": "摇滚恶魔",
+      "icon": "/tft/emblems/demonvision19.png",
+      "source": "craftable"
+    },
+    {
+      "id": "hitmaker19",
+      "name": "音乐制作人纹章",
+      "shortName": "音乐制作人",
+      "traitId": "hitmaker19",
+      "traitName": "音乐制作人",
+      "icon": "/tft/emblems/hitmaker19.png",
+      "source": "craftable"
+    },
+    {
+      "id": "truedamage19",
+      "name": "真实伤害纹章",
+      "shortName": "真实伤害",
+      "traitId": "truedamage19",
+      "traitName": "真实伤害",
+      "icon": "/tft/emblems/truedamage19.png",
+      "source": "drop"
+    },
+    {
+      "id": "frontman19",
+      "name": "主唱纹章",
+      "shortName": "主唱",
+      "traitId": "frontman19",
+      "traitName": "主唱",
+      "icon": "/tft/emblems/frontman19.png",
+      "source": "craftable"
+    },
+    {
+      "id": "juggernaut19",
+      "name": "主宰纹章",
+      "shortName": "主宰",
+      "traitId": "juggernaut19",
+      "traitName": "主宰",
+      "icon": "/tft/emblems/juggernaut19.png",
+      "source": "drop"
+    },
+    {
+      "id": "kda19",
+      "name": "K/DA纹章",
+      "shortName": "K/DA",
+      "traitId": "kda19",
+      "traitName": "K/DA",
+      "icon": "/tft/emblems/kda19.png",
+      "source": "craftable"
+    }
+  ],
+  "craftRecipes": {
+    "spatula": {
+      "demonvision19": "拳套",
+      "heartsteel19": "锁子甲",
+      "illbeats19": "巨人腰带",
+      "ionicspark19": "负极斗篷",
+      "kda19": "无用大棒",
+      "oceansong19": "女神之泪",
+      "pentakill19": "暴风大剑",
+      "virtuosos19": "反曲之弓"
+    },
+    "pan": {
+      "arcanist19": "无用大棒",
+      "bodyguard19": "锁子甲",
+      "frontman19": "巨人腰带",
+      "hitmaker19": "暴风大剑",
+      "mosher19": "负极斗篷",
+      "prodigy19": "女神之泪",
+      "renegade19": "拳套",
+      "swiftstriker19": "反曲之弓"
+    }
+  },
+  "professionEmblemIds": [
+    "arcanist19",
+    "bodyguard19",
+    "choreographer19",
+    "collab19",
+    "encore19",
+    "frontman19",
+    "hitmaker19",
+    "juggernaut19",
+    "manager19",
+    "mosher19",
+    "prodigy19",
+    "renegade19",
+    "swiftstriker19",
+    "trickshot19"
+  ]
+}

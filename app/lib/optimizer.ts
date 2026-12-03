@@ -17,6 +17,9 @@ export type Champion = {
   traitWeights: Record<string, number>;
   image: string;
   group: string;
+  unlock: boolean;
+  slots: number;
+  featured: string | null;
 };
 
 export type Emblem = {
@@ -33,7 +36,6 @@ export type TftData = {
   traits: Trait[];
   champions: Champion[];
   emblems: Emblem[];
-  khazixEvolutionTraits: string[];
 };
 
 export type BoardTrait = Trait & {
@@ -67,7 +69,6 @@ export type BoardResult = {
   activeTraits: BoardTrait[];
   emblemAssignments: EmblemAssignment[];
   craftedEmblems: CraftedEmblem[];
-  khazixEvolutionTraits: string[];
   score: number;
   totalCost: number;
 };
@@ -76,29 +77,17 @@ const glpkPromise = GLPK();
 const variableName = (prefix: string, id: string) =>
   `${prefix}_${id.replace(/[^a-z0-9-]/gi, '_')}`;
 
-function championWeights(
-  champion: Champion,
-  data: TftData,
-  evolvedKhazix: boolean,
-) {
-  const weights = { ...champion.traitWeights };
-  if (evolvedKhazix && champion.id.includes('18-khazix')) {
-    for (const name of data.khazixEvolutionTraits) weights[name] = 1;
-  }
-  return weights;
-}
-
 async function solveBoard(
   data: TftData,
   level: number,
   emblemCounts: Record<string, number>,
-  evolvedKhazix: boolean,
+  includeUnlocks: boolean,
   exclusions: string[][],
   craftBudgets: CraftBudget[],
 ): Promise<BoardResult> {
   const glpk = await glpkPromise;
   const championPool = data.champions.filter(
-    (champion) => evolvedKhazix || !champion.id.includes('18-khazix'),
+    (champion) => includeUnlocks || !champion.unlock,
   );
   const scoringTraits = data.traits.filter(
     (trait) => !trait.unique && trait.breakpoints.length > 0,
@@ -126,21 +115,28 @@ async function solveBoard(
       name: 'slots',
       vars: championPool.map((champion) => ({
         name: championVariables.get(champion.id)!,
-        coef: 1,
+        coef: champion.slots,
       })),
       bnds: { type: glpk.GLP_FX, lb: level, ub: level },
     },
-    {
-      name: 'lux',
-      vars: championPool
-        .filter((champion) => champion.group === 'lux')
-        .map((champion) => ({
-          name: championVariables.get(champion.id)!,
-          coef: 1,
-        })),
-      bnds: { type: glpk.GLP_UP, lb: 0, ub: 1 },
-    },
   ];
+  const groups = new Map<string, Champion[]>();
+  for (const champion of championPool) {
+    const variants = groups.get(champion.group) ?? [];
+    variants.push(champion);
+    groups.set(champion.group, variants);
+  }
+  for (const variants of groups.values()) {
+    if (variants.length < 2) continue;
+    subjectTo.push({
+      name: 'variants_' + variants[0].id,
+      vars: variants.map((c) => ({
+        name: championVariables.get(c.id)!,
+        coef: 1,
+      })),
+      bnds: { type: glpk.GLP_UP, lb: 0, ub: 1 },
+    });
+  }
 
   const objectiveVars = championPool.map((champion) => ({
     name: championVariables.get(champion.id)!,
@@ -194,8 +190,7 @@ async function solveBoard(
     objectiveVars.push({ name: traitVariable, coef: 100 });
 
     const eligibleChampions = championPool.filter(
-      (champion) =>
-        !(championWeights(champion, data, evolvedKhazix)[trait.name] > 0),
+      (champion) => !(champion.traitWeights[trait.name] > 0),
     );
     const craftAssignmentVars: string[] = [];
 
@@ -224,9 +219,7 @@ async function solveBoard(
         ...championPool
           .map((champion) => ({
             name: championVariables.get(champion.id)!,
-            coef: -(
-              championWeights(champion, data, evolvedKhazix)[trait.name] ?? 0
-            ),
+            coef: -(champion.traitWeights[trait.name] ?? 0),
           }))
           .filter((entry) => entry.coef !== 0),
         ...craftAssignmentVars.map((name) => ({ name, coef: -1 })),
@@ -288,7 +281,7 @@ async function solveBoard(
         name: championVariables.get(id)!,
         coef: 1,
       })),
-      bnds: { type: glpk.GLP_UP, lb: 0, ub: level - 1 },
+      bnds: { type: glpk.GLP_UP, lb: 0, ub: championIds.length - 1 },
     });
   });
 
@@ -318,7 +311,6 @@ async function solveBoard(
       activeTraits: [],
       emblemAssignments: [],
       craftedEmblems: [],
-      khazixEvolutionTraits: [],
       score: 0,
       totalCost: 0,
     };
@@ -362,9 +354,7 @@ async function solveBoard(
   const counts = new Map<string, number>();
 
   for (const champion of champions) {
-    for (const [name, weight] of Object.entries(
-      championWeights(champion, data, evolvedKhazix),
-    )) {
+    for (const [name, weight] of Object.entries(champion.traitWeights)) {
       counts.set(name, (counts.get(name) ?? 0) + weight);
     }
   }
@@ -402,11 +392,6 @@ async function solveBoard(
     activeTraits,
     emblemAssignments,
     craftedEmblems,
-    khazixEvolutionTraits: champions.some((champion) =>
-      champion.id.includes('18-khazix'),
-    )
-      ? data.khazixEvolutionTraits
-      : [],
     score: activeTraits.length,
     totalCost: champions.reduce((sum, champion) => sum + champion.cost, 0),
   };
@@ -416,7 +401,7 @@ export async function optimizeBoards(
   data: TftData,
   level: number,
   emblemCounts: Record<string, number>,
-  evolvedKhazix = false,
+  includeUnlocks = false,
   limit = 3,
   craftBudgets: CraftBudget[] = [],
 ): Promise<BoardResult[]> {
@@ -429,7 +414,7 @@ export async function optimizeBoards(
       data,
       level,
       emblemCounts,
-      evolvedKhazix,
+      includeUnlocks,
       exclusions,
       craftBudgets,
     );

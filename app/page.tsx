@@ -10,8 +10,8 @@ import {
 import { Check, Copy, Info, Leaf, LoaderCircle, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
-import rawData from '@/app/data/tft-set18.json';
-import rawPlannerCodes from '@/app/data/tft-set18-planner.json';
+import rawData from '@/app/data/tft-set19.json';
+import rawPlannerCodes from '@/app/data/tft-set19-planner.json';
 import {
   optimizeBoards,
   type BoardResult,
@@ -23,18 +23,7 @@ const data = rawData as unknown as TftData;
 const plannerCodes = rawPlannerCodes as Record<string, number>;
 const levels = [8, 9, 10, 11] as const;
 const defaultCounts: Record<string, number> = {};
-const professionEmblemIds = new Set([
-  '18-executioner',
-  '18-brawler',
-  '18-spellweaver',
-  '18-defender',
-  '18-slayer',
-  '18-hunter',
-  '18-invoker',
-  '18-rapidfire',
-  '18-vanguard',
-  'juggernaut18',
-]);
+const professionEmblemIds = new Set(rawData.professionEmblemIds);
 const sortByCraftability = (emblems: TftData['emblems']) =>
   [...emblems].sort(
     (a, b) => Number(a.source === 'drop') - Number(b.source === 'drop'),
@@ -61,28 +50,10 @@ const craftToolMeta = {
     scope: '职业纹章',
   },
 } satisfies Record<CraftTool, { name: string; icon: string; scope: string }>;
-const craftRecipes: Record<CraftTool, Record<string, string>> = {
-  spatula: {
-    '18-blackthorn': '巨人腰带',
-    '18-fae': '暴风大剑',
-    primal18: '拳套',
-    '18-sprykin': '负极斗篷',
-    '18-lunar': '女神之泪',
-    '18-elderwood': '锁子甲',
-    '18-blossom': '无用大棒',
-    '18-inferno': '反曲弓',
-  },
-  pan: {
-    '18-vanguard': '锁子甲',
-    '18-hunter': '暴风大剑',
-    '18-slayer': '负极斗篷',
-    '18-invoker': '女神之泪',
-    '18-brawler': '巨人腰带',
-    '18-executioner': '拳套',
-    '18-rapidfire': '反曲弓',
-    '18-spellweaver': '无用大棒',
-  },
-};
+const craftRecipes: Record<
+  CraftTool,
+  Record<string, string>
+> = rawData.craftRecipes;
 const componentIcons: Record<string, string> = {
   巨人腰带: '/tft/items/giants-belt.png',
   暴风大剑: '/tft/items/bf-sword.png',
@@ -91,7 +62,7 @@ const componentIcons: Record<string, string> = {
   女神之泪: '/tft/items/tear-of-the-goddess.png',
   锁子甲: '/tft/items/chain-vest.png',
   无用大棒: '/tft/items/needlessly-large-rod.png',
-  反曲弓: '/tft/items/recurve-bow.png',
+  反曲之弓: '/tft/items/recurve-bow.png',
 };
 const craftableEmblems: Record<CraftTool, TftData['emblems']> = {
   spatula: data.emblems.filter((emblem) => emblem.id in craftRecipes.spatula),
@@ -103,6 +74,7 @@ const costColors: Record<number, string> = {
   3: '#49a4c8',
   4: '#aa69d5',
   5: '#d6a54d',
+  7: '#e58c73',
 };
 
 const staticAsset = (src: string) => (src.startsWith('/') ? `.${src}` : src);
@@ -116,7 +88,7 @@ const createTeamPlannerCode = (board: BoardResult) => {
   while (codes.length < 10) codes.push(0);
   return `02${codes
     .map((code) => code.toString(16).padStart(3, '0'))
-    .join('')}TFTSet18`;
+    .join('')}TFTSet19`;
 };
 
 function StaticImage({
@@ -137,7 +109,7 @@ export default function Home() {
   const [craftToolCounts, setCraftToolCounts] = useState<
     Record<CraftTool, number>
   >({ spatula: 0, pan: 0 });
-  const [evolvedKhazix, setEvolvedKhazix] = useState(false);
+  const [includeUnlocks, setIncludeUnlocks] = useState(false);
   const [results, setResults] = useState<
     Partial<Record<number, BoardResult[]>>
   >({});
@@ -188,7 +160,7 @@ export default function Home() {
             data,
             level,
             emblemCounts,
-            evolvedKhazix,
+            includeUnlocks,
             2,
             craftBudgets,
           );
@@ -208,7 +180,7 @@ export default function Home() {
       cancelled = true;
       window.clearTimeout(timer);
     };
-  }, [craftBudgets, emblemCounts, evolvedKhazix]);
+  }, [craftBudgets, emblemCounts, includeUnlocks]);
 
   const cycleCraftTool = (tool: CraftTool) => {
     setCraftToolCounts((current) => ({
@@ -263,7 +235,9 @@ export default function Home() {
           </div>
           <div className="flex items-center gap-2 text-xs text-[#8fa097]">
             <span className="status-dot" />
-            <span>S18 · 18.1 离线数据</span>
+            <span>
+              S{rawData.meta.set} · {rawData.meta.patch} 离线数据
+            </span>
           </div>
         </div>
       </header>
@@ -419,17 +393,15 @@ export default function Home() {
 
             <div className="mt-4 flex items-center justify-between rounded-xl border border-[#7caf91]/15 bg-[#7caf91]/[0.045] p-3">
               <div>
-                <p className="text-sm font-medium text-[#b8c9c0]">
-                  满进化卡兹克
-                </p>
+                <p className="text-sm font-medium text-[#b8c9c0]">可解锁弈子</p>
                 <p className="mt-0.5 text-[11px] text-[#687d73]">
-                  开启后纳入候选，并标出四项所需进化
+                  开启后按已满足解锁条件计算
                 </p>
               </div>
               <Switch
-                checked={evolvedKhazix}
-                onCheckedChange={setEvolvedKhazix}
-                aria-label="计入满进化卡兹克"
+                checked={includeUnlocks}
+                onCheckedChange={setIncludeUnlocks}
+                aria-label="计入可解锁弈子"
               />
             </div>
           </section>
@@ -603,12 +575,6 @@ export default function Home() {
                               const isNew =
                                 activeLevel > 8 &&
                                 !previousGroups.has(champion.group);
-                              const isEvolved =
-                                board.khazixEvolutionTraits.length > 0 &&
-                                champion.id.includes('18-khazix');
-                              const doubleTrait = Object.entries(
-                                champion.traitWeights,
-                              ).find(([, value]) => value > 1)?.[0];
                               return (
                                 <article
                                   key={champion.id}
@@ -657,28 +623,15 @@ export default function Home() {
                                     )}
                                   </div>
                                   <h3 title={champion.name}>{champion.name}</h3>
-                                  {(isEvolved || doubleTrait) && (
+                                  {champion.featured && (
                                     <p className="special-note">
-                                      {isEvolved
-                                        ? '四项进化'
-                                        : `${doubleTrait} ×2`}
+                                      客串{champion.featured}
                                     </p>
                                   )}
                                 </article>
                               );
                             })}
                           </div>
-
-                          {board.khazixEvolutionTraits.length > 0 && (
-                            <div className="khazix-evolution-callout">
-                              <span>卡兹克需进化</span>
-                              <div>
-                                {board.khazixEvolutionTraits.map((trait) => (
-                                  <b key={trait}>{trait}</b>
-                                ))}
-                              </div>
-                            </div>
-                          )}
 
                           <div className="my-4 h-px bg-white/7" />
                           <div className="flex flex-wrap gap-2">
@@ -715,8 +668,8 @@ export default function Home() {
                   <div className="mt-5 flex items-start gap-2 rounded-xl border border-white/6 bg-black/10 px-3 py-2.5 text-[11px] leading-5 text-[#667a71]">
                     <Info className="mt-0.5 size-3.5 shrink-0" />
                     <p>
-                      每个人口独立求最优解；“本级新增”仅用于对照上一人口主清单。拉克丝选定羁绊按
-                      2 层计算，专属羁绊与隐藏日月双蚀不计入总数。
+                      每个人口独立求最优解；“本级新增”仅用于对照上一人口主清单。按一星计算
+                      K/DA，合奏的随机成员和战斗中生成的纹章不计入。
                     </p>
                   </div>
                 </>
