@@ -249,14 +249,6 @@ export default function Home() {
             className="panel h-full p-4 sm:p-5"
             aria-labelledby="emblem-heading"
           >
-            <CollabPicker
-              enabled={collabEnabled}
-              onToggle={setCollabEnabled}
-              picks={collabPicks}
-              onPick={setCollabPicks}
-              matches={collabMatches}
-              champions={collabPool}
-            />
             <div className="mb-4 flex items-center justify-between">
               <h2
                 id="emblem-heading"
@@ -413,6 +405,14 @@ export default function Home() {
                 aria-label="计入可解锁弈子"
               />
             </div>
+            <CollabPicker
+              enabled={collabEnabled}
+              onToggle={setCollabEnabled}
+              picks={collabPicks}
+              onPick={setCollabPicks}
+              matches={collabMatches}
+              champions={collabPool}
+            />
           </section>
 
           <section

@@ -738,25 +738,6 @@ body {
     border-radius: 8px;
     background: #d2c28415;
   }
-  .collab-search {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    padding: 6px 9px;
-    border: 1px solid #ffffff20;
-    border-radius: 7px;
-    background: #0c1713;
-    color: #99a99f;
-  }
-  .collab-search:focus-within { border-color: #c7b877; }
-  .collab-search input {
-    min-width: 0;
-    flex: 1;
-    background: transparent;
-    color: #e5e5d8;
-    font-size: 13px;
-    outline: none;
-  }
   .collab-cost, .collab-action, .collab-matches button, button.collab-unit {
     cursor: pointer;
   }
