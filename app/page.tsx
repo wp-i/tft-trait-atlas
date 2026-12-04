@@ -17,6 +17,7 @@ import {
 } from '@/app/lib/optimizer';
 
 const data = rawData as unknown as TftData;
+const dataWithoutCollab = withCollabMembers(data, []);
 const plannerCodes = rawPlannerCodes as Record<string, number>;
 const collabPoolIds = new Set(collabGroups.flat());
 const collabPool = data.champions
@@ -107,7 +108,7 @@ export default function Home() {
     [collabPicks],
   );
   const boardData = useMemo(() => {
-    if (!collabEnabled) return data;
+    if (!collabEnabled || collabPicks.length === 0) return dataWithoutCollab;
     const members = collabMatches.length === 1 ? collabMatches[0] : collabPicks;
     return withCollabMembers(data, members);
   }, [collabEnabled, collabMatches, collabPicks]);

@@ -5,7 +5,14 @@ export const collabGroups: string[][] = groups;
 export const collabTrait = '合奏';
 
 export function withCollabMembers(data: TftData, memberIds: string[]): TftData {
-  if (!memberIds.length) return data;
+  if (!memberIds.length) {
+    return {
+      ...data,
+      champions: data.champions.filter(
+        (champion) => champion.apiName !== 'DA_Sona19',
+      ),
+    };
+  }
   const members = new Set(memberIds);
   return {
     ...data,
