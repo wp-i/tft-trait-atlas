@@ -4,6 +4,16 @@
 
 @custom-variant dark (&:is(.dark *));
 
+.embedded-solver,
+.embedded-solver :is(.variant-scroll, .collab-options, .collab-matches) {
+  scrollbar-width: none;
+}
+
+.embedded-solver::-webkit-scrollbar,
+.embedded-solver :is(.variant-scroll, .collab-options, .collab-matches)::-webkit-scrollbar {
+  display: none;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
